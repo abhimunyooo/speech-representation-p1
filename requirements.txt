@@ -1,0 +1,6 @@
+librosa
+torchaudio
+numpy
+matplotlib
+soundfile
+streamlit
